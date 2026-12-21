@@ -1,0 +1,1 @@
+Projekt przekształcający ESP32 w prosty telegraf Morse’a. Sygnał z czujnika dotykowego trafia po kablu USB (Serial) przez lokalny mostek w Pythonie do serwera FastAPI, który dekoduje znaki i w czasie rzeczywistym przesyła je przez WebSocket do przeglądarki.
